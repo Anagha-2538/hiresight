@@ -1,0 +1,60 @@
+# Streamlit Configuration for HireSight Platform
+# This file configures the Streamlit application for both local and production deployment
+
+[theme]
+primaryColor = "#1976d2"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f9fa"
+textColor = "#262730"
+font = "sans serif"
+
+[server]
+# Run in headless mode (no browser auto-open)
+headless = true
+
+# Port configuration (default: 8501)
+port = 8501
+
+# CORS settings - must be true when XSRF protection is enabled
+enableCORS = true
+
+# Enable XSRF protection for security
+enableXsrfProtection = true
+
+# Maximum upload size in MB (for resume uploads)
+maxUploadSize = 5
+
+# Enable WebSocket compression for better performance
+enableWebsocketCompression = true
+
+[browser]
+# Disable usage statistics collection
+gatherUsageStats = false
+
+# Server address for local development
+serverAddress = "localhost"
+serverPort = 8501
+
+[runner]
+# Enable magic commands
+magicEnabled = true
+
+# Enable fast reruns for better performance
+fastReruns = true
+
+[client]
+# Show detailed error messages (useful for debugging)
+# Consider setting to false in production for security
+showErrorDetails = true
+
+# Toolbar mode: "auto", "developer", "viewer", "minimal"
+toolbarMode = "minimal"
+
+[logger]
+# Logging level: "error", "warning", "info", "debug"
+level = "info"
+
+# Enable message cache for better performance
+messageFormat = "%(asctime)s %(message)s"
+
+
